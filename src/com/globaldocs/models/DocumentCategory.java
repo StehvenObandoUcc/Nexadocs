@@ -1,0 +1,5 @@
+package com.globaldocs.models;
+
+public enum DocumentCategory {
+    FACTURA_ELECTRONICA, CONTRATO_LEGAL, REPORTE_FINANCIERO, CERTIFICADO_DIGITAL, DECLARACION_TRIBUTARIA
+}
